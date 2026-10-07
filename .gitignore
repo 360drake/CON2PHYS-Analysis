@@ -1,0 +1,11 @@
+.vscode/
+Data/
+Results/
+Archive/
+Testing ground.*
+
+
+# Ignore temp files, pkl data files, and pdfs
+*.tmp
+*.pkl
+*.pdf
