@@ -9,3 +9,4 @@ Testing ground.*
 *.tmp
 *.pkl
 *.pdf
+*.pyc
